@@ -24,7 +24,7 @@ The [KEGG mapper – reconstruct tool](https://www.genome.jp/kegg/mapper/reconst
 The main objective of this project is to smoothen the transition from genome sequences to pathway visualization. The project aims to provide a tool/pipeline that generates the exact identifiers and format required by the KEGG mapper from multiple genome sequences.  
 
 # Overall workflow
-
+![](https://github.com/sang-15/Mixing-Metabolomes/blob/main/workflow.png?raw=true)
 
 # Goals & Non-Goals 
 ## Goals 
