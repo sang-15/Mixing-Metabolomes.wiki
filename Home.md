@@ -16,6 +16,10 @@ Welcome to the Mixing-Metabolomes wiki!
   * Aggregation – Sang 
   * Optimize GitHub page – Sang 
 
+# Completed tasks
+* Initial presentation
+* Initial design and planning
+
 # Overview and context 
 Pathway analysis is one of the most extensively used bioinformatic tools for providing information on a complex network of biological connections. In general, metabolic pathways are frequently thought of as the molecular interactions, reactions, and associated networks that regulate all metabolism within a single species. Bacterial species, on the other hand, do not exist in isolation in their natural habitat, but rather in a community with other bacteria. It is common that some of the metabolic pathways of a single bacterial species are reliant on the presence of another bacteria species. These synergistic effects that occurred inside a bacterial community are valuable for better understanding the interactions and relationships that exist within such a community. 
 
