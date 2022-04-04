@@ -1,24 +1,26 @@
 Welcome to the Mixing-Metabolomes wiki!
 
-# Current progress - Week 2 (3/29 – 4/4) 
-* **Repo check #1 due on 4/4**  
-* Drafting code: **The first draft is to complete the pipeline with a single input with accession number NCBI** 
-  * Retrieve data + Wrapper formatting (adding flags etc) - Larissa
-  * Prokka + Silent gene - Megan 
-  * Aggregation – Sang 
-  * Create GitHub page – Sang 
+# Current progress - Week 3 (4/5 – 4/11) 
+* **Repo check #2 due on 4/11**  
+* Drafting code: **The 2nd draft is to complete the pipeline with multiple input with accession number NCBI** 
+  * Larissa
+    * Retrieve data + Wrapper input formatting
+  * Megan
+    * Prokka + Silent gene
+    * Test functionality of the competed draft wrapper with single and multiple accession number from NCBI
+  * Sang 
+    * Aggregation
+    * Optimize GitHub pages
+    * Start on application notes
 
-# Upcoming - Week 3 (4/5 – 4/11)
-* Repo check #2 due on 4/11  
-* Drafting code: The 2nd draft is to complete the pipeline with multiple input with accession number NCBI 
-  * Retrieve data + Wrapper formatting (adding flags etc) - Larissa
-  * Prokka + Silent gene - Megan 
-  * Aggregation – Sang 
-  * Optimize GitHub page – Sang 
+# Upcoming - Week 4 (4/12 – 4/18) 
+* Repo check #3 due on 4/18  
+* Finalize entire project: Complete the pipeline by allowing user specific FASTA file and taxonomy information 
 
 # Completed tasks
 * Initial presentation
 * Initial design and planning
+* Initial foundations of each part of the wrapper 
 
 # Overview and context 
 Pathway analysis is one of the most extensively used bioinformatic tools for providing information on a complex network of biological connections. In general, metabolic pathways are frequently thought of as the molecular interactions, reactions, and associated networks that regulate all metabolism within a single species. Bacterial species, on the other hand, do not exist in isolation in their natural habitat, but rather in a community with other bacteria. It is common that some of the metabolic pathways of a single bacterial species are reliant on the presence of another bacteria species. These synergistic effects that occurred inside a bacterial community are valuable for better understanding the interactions and relationships that exist within such a community. 
