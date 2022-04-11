@@ -2,7 +2,7 @@ Welcome to the Mixing-Metabolomes wiki!
 
 # Current progress - Week 4 (4/12 – 4/18) 
 * **Repo check #3 due on 4/18**  
-* Finalize entire project: **Complete the pipeline by allowing user specific FASTA file and taxonomy information ** 
+* Finalize entire project: **Complete the pipeline by allowing user specific FASTA file and taxonomy information** 
   * Larissa
     * Retrieve data + Wrapper input formatting
   * Megan
