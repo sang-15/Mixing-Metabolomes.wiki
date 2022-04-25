@@ -1,29 +1,5 @@
 Welcome to the Mixing-Metabolomes wiki!
 
-# Current progress - Week 4 (4/12 – 4/18) 
-* **Repo check #3 due on 4/18**  
-* Finalize entire project: **Complete the pipeline by allowing user specific FASTA file and taxonomy information** 
-  * Larissa
-    * Retrieve data + Wrapper input formatting
-  * Megan
-    * Prokka + Silent gene
-    * Test functionality of the competed draft wrapper with single and multiple accession number from NCBI
-      * Estimate run-time and memory usage 
-  * Sang 
-    * Aggregation
-    * Optimize GitHub pages
-    * App Note Draft
-
-# Upcoming - Week 5 (4/19 – 4/25) 
-* App Note Draft due on 4/25 
-* Finalize testing the functionality of the code and GitHub page
-* Prepare app note draft 
-
-# Completed tasks
-* Initial presentation
-* Initial design and planning
-* Draft completed 
-
 # Overview and context 
 Pathway analysis is one of the most extensively used bioinformatic tools for providing information on a complex network of biological connections. In general, metabolic pathways are frequently thought of as the molecular interactions, reactions, and associated networks that regulate all metabolism within a single species. Bacterial species, on the other hand, do not exist in isolation in their natural habitat, but rather in a community with other bacteria. It is common that some of the metabolic pathways of a single bacterial species are reliant on the presence of another bacteria species. These synergistic effects that occurred inside a bacterial community are valuable for better understanding the interactions and relationships that exist within such a community. 
 
